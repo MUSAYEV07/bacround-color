@@ -1,0 +1,169 @@
+* {
+    padding: 0;
+    margin: 0%;
+    box-sizing: border-box;
+    /* font-family: sans-serif; */
+}
+
+.container {
+    width: 144opx;
+}
+
+.navbar {
+    display: flex;
+    justify-content:center;
+    align-items: center;
+    background-color: #222222;
+    padding: 25px;
+    gap: 101px;
+    height: 41px;
+    
+}
+
+.rasm1 {
+    width: 56;
+    height: 46;
+    angle: 0 deg;
+    opacity: 1;
+    top: 18px;
+    left: 57px;
+
+}
+
+
+.menyu{
+   list-style: none;
+   text-decoration: none;
+    display: flex;
+        justify-content: center;
+        gap: 101px;
+        font-family: bold;
+
+        
+        
+}
+a{
+    text-decoration: none;
+    color: white;
+    font-family: inter;
+}
+
+#hero{
+    background-image: url(../images/pubg.png);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    
+}
+
+
+
+
+/* .btn_1{
+    
+        background-color:#F1A900 ;
+        color: #000000;
+        margin-top: 349px;
+        margin-left: 453px;
+        padding-top: 25px;
+        padding-left: 45px;
+        padding-bottom:26px ;
+        padding-right: 43px;
+        width: 250px;
+        height: 100px;
+        font-size: 40px;
+}
+.btn_2{
+    margin-left:752px;
+    margin-top: 200px;
+    padding-top: 25px;
+    padding-left: 45px;
+    padding-bottom: 26px;
+    padding-right: 43px;
+    width: 235px;
+    height: 73px;
+    background-color: #000000;
+    color: #FFFFFF;
+
+}
+  */
+  .btn{
+    width:205px ;
+    height: 73px;
+    margin-top: 400px;
+    margin-left: 400px;
+    list-style: italic;
+    font-size: 40px;
+    
+  }
+  .btn1{
+   background-color:#F1A900 ; 
+   color: black;
+  
+
+  }
+  .btn2{
+    background-color: #000;
+    color: white;
+  }
+  .ERANGEL{
+    width:966px ;
+    height:202px ;
+    background-color:#F1A90054;
+    text-align: center;
+    border-radius: 10px;
+    padding: 60px;
+    margin-left: 290px;
+    margin-top:31px ;
+    
+  }
+  .ERANGEL h1 {
+    padding-top: 24px;
+    font-size: 50px;
+  }
+
+  .cardlar{
+    padding-top: 40px;
+    display: flex;
+    background-color: #000;
+    margin-top: 20px;
+    justify-content: space-between;
+
+  }
+  .cardlar ul{
+    width:px;
+    height: 24px;
+    display: flex;
+    gap: 200px;
+    padding-right: 200px;
+    
+  }
+
+  .cont{
+    background-color: #000;
+    display: flex;
+    justify-content: space-between;
+    
+  }
+  .btn_a1{
+     width: 152px;
+      height: 65px;
+      left: 1191px;
+     font-family: bold;
+     background-color:#F1A900;
+    
+  }
+  .cont ul select {
+    background-color: red;
+    width: 150px;
+      height: 35px;
+    
+  }
+  .img_a1{
+    width: 56px;
+      height: 46px;
+      angle: 0 deg;
+      opacity: 1;
+      margin-top:  18px;
+      margin-left: 57px;
+  }
